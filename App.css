@@ -1,0 +1,73 @@
+body{
+    margin:0;
+    padding:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    background-color: rgb(208, 209, 170);
+}
+.container{
+    height:65vh;
+    width:50vh;
+    background-color: rgb(80, 79, 79);
+    border-radius: 1rem;
+    padding-left: 1rem;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3); /* Example shadow */
+}
+.text{
+    margin-top: 2rem;
+    margin-left: 0.5rem;
+    padding-right: 0.5rem;
+    height: 10vh;
+    width: 45vh;
+    font-size: 1.5rem;
+    text-align: right;
+    border-radius: 1rem;
+    background-color: rgb(208, 208, 208);
+    border: none;
+    color:black;
+
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+
+}
+ button{
+    height: 6vh;
+    width: 9vh;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    font-size: 1.5rem;
+    border-radius: 0.5rem;
+    /* background-color: rgb(151, 151, 151); */
+     background-color: rgb(105, 105, 105);
+    color:white;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.8);
+
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(80, 80, 80);
+    color:white;
+   
+}
+.btn-C{
+    background-color: rgb(255, 99, 71);
+    color: white;
+}
+
+.btn-C:hover{
+    background-color: rgb(204, 78, 61);
+    color: white;
+   
+}
+
+.btn-equal{
+    width:10rem;
+}
